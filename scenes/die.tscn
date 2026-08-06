@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cxwv0m08k053m"]
+
+[ext_resource type="Script" uid="uid://l12yo4qvxo7" path="res://scripts/dice/die.gd" id="1_5x8g4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ak48y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ak48y"]
+
+[node name="Die" type="RigidBody3D" unique_id=548662749]
+script = ExtResource("1_5x8g4")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1548366675]
+mesh = SubResource("BoxMesh_ak48y")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=882425316]
+shape = SubResource("BoxShape3D_ak48y")
