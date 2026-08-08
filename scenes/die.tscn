@@ -14,3 +14,51 @@ mesh = SubResource("BoxMesh_ak48y")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=882425316]
 shape = SubResource("BoxShape3D_ak48y")
+
+[node name="Face1" type="Label3D" parent="." unique_id=1022013475]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.51, 0)
+no_depth_test = true
+modulate = Color(0.07484526, 0.07484528, 0.07484526, 1)
+text = "1"
+font_size = 80
+outline_size = 8
+
+[node name="Face2" type="Label3D" parent="." unique_id=630992008]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.51, 0, 0)
+no_depth_test = true
+modulate = Color(0.0018410678, 0.0018410682, 0.0018410678, 1)
+text = "2"
+font_size = 80
+outline_size = 8
+
+[node name="Face3" type="Label3D" parent="." unique_id=1561119705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.51)
+no_depth_test = true
+modulate = Color(0.015971804, 0.015971802, 0.015971802, 1)
+text = "3"
+font_size = 80
+outline_size = 8
+
+[node name="Face4" type="Label3D" parent="." unique_id=692629617]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -0.51)
+no_depth_test = true
+modulate = Color(0.07082722, 0.07082721, 0.07082722, 1)
+text = "4"
+font_size = 80
+outline_size = 8
+
+[node name="Face5" type="Label3D" parent="." unique_id=455353848]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.51, 0, 0)
+no_depth_test = true
+modulate = Color(0, 0, 0, 1)
+text = "5"
+font_size = 80
+outline_size = 8
+
+[node name="Face6" type="Label3D" parent="." unique_id=1837646193]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -0.51, 0)
+no_depth_test = true
+modulate = Color(0, 0, 0, 1)
+text = "6"
+font_size = 80
+outline_size = 8
